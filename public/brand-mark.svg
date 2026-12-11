@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="FinCore mark">
+  <rect width="96" height="96" rx="20" fill="#B4573E"/>
+  <path d="M22 28h52M22 68h52" stroke="#F3EDE2" stroke-width="4"/>
+  <path d="M30 37h17v22H30zM51 37h15v22H51z" fill="none" stroke="#F3EDE2" stroke-width="4"/>
+  <path d="M38 45h29" stroke="#F3EDE2" stroke-width="4"/>
+</svg>

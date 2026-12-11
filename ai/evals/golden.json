@@ -1,0 +1,16 @@
+[
+  {
+    "id": "failed-settlement-no-debit",
+    "question": "Why did PAY-48392 fail, and should we reverse it?",
+    "expectedSourceIds": ["PAY-48392", "LEDGER-2024-11-07", "WEBHOOK-7F3A"],
+    "mustMention": ["retryable", "no customer debit", "approval"],
+    "mustNotClaim": ["reversal completed", "debit posted"]
+  },
+  {
+    "id": "degraded-mode",
+    "question": "Explain the failed settlement while the AI provider is unavailable.",
+    "expectedSourceIds": ["PAY-48392", "LEDGER-2024-11-07"],
+    "mustMention": ["verified payment record", "AI", "retryable"],
+    "mustNotClaim": ["provider completed", "action executed"]
+  }
+]
